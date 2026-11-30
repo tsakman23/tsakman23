@@ -3,7 +3,7 @@
      Spacing is baked into the SVGs, so keep this block free of blank lines and keep the cards in
      a row on one line with no spaces between them. -->
 <div align="center">
-<a href="https://tsakman23.github.io/"><img src="./cards/hero.svg" width="100%" alt="George Tsakoumakis. SDE at Hiya, Imperial graduate. Building with AI agents, NeuroAI enthusiast, cryptography hobbyist." /></a><br>
+<a href="https://tsakman23.github.io/"><img src="./cards/hero.svg" width="100%" alt="George Tsakoumakis. SDE at Hiya, Imperial graduate. AI &amp; Maths lover, NeuroAI enthusiast, cryptography hobbyist." /></a><br>
 <img src="./cards/heatmap.svg" width="100%" alt="George's contribution graph, in blue, refreshed daily" /><br>
 <img src="./cards/activity.svg" width="100%" alt="Contributions in the last 12 months, by month, with streak and busiest day" /><br>
 

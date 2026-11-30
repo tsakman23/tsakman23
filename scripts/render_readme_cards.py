@@ -182,18 +182,18 @@ def hero():
 <text class="r" {d(0.15)} x="44" y="190" font-family="{SERIF}" font-size="116" letter-spacing="-2.5" fill="{INK}">George</text>
 <text class="r" {d(0.3)} x="44" y="290" font-family="{SERIF}" font-style="italic" font-size="116" letter-spacing="-2.5" fill="url(#shine)">Tsakoumakis</text>
 <g class="r" {d(0.55)}>
-  {text_lines(48, 338, ["Building with AI agents, NeuroAI enthusiast,", "cryptography hobbyist."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
+  {text_lines(48, 338, ["AI & Maths lover, NeuroAI enthusiast,", "cryptography hobbyist."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
 </g>
 <g class="f" {d(0.8)}>
   <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">tsakman23.github.io</text>
-  <text class="nu" x="186" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
+  <text class="nu" x="209" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
 </g>
 <g transform="translate(560 46) scale({s}) translate(-20 -37)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
   {''.join(portrait)}
 </g>
 """
     write("hero.svg", svg(W, h, body, ["serif", "serif-i", "sans", "mono"],
-                          "George Tsakoumakis. SDE at Hiya, Imperial graduate. Building with AI agents, NeuroAI enthusiast, cryptography hobbyist."))
+                          "George Tsakoumakis. SDE at Hiya, Imperial graduate. AI & Maths lover, NeuroAI enthusiast, cryptography hobbyist."))
 
 
 # ---- 2 · world tiles ----------------------------------------------------------
